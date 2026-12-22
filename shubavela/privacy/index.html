@@ -85,18 +85,19 @@
         geocoding services may process location
         information to identify your city and time zone.</p>
 
-        <p>On Android devices, ShubaVela uses Android
-        system location services and, when available,
-        the system geocoding service to identify your
-        city or region. The application uses the device
-        time zone.</p>
+        <p>On Android, ShubaVela requests only approximate location
+        access. It does not require precise or background location
+        permission. It uses Android system location services and,
+        starting with app version 1.0.2, Google Play services where
+        available. The system geocoding service may identify your city
+        or region. ShubaVela uses the device time zone.</p>
 
         <p>These platform services may process location
         information through their own systems and are
         subject to the applicable service provider's
         privacy policies.</p>
 
-        <p>On supported devices, users may choose
+        <p>On supported Apple devices, users may choose
         approximate or precise location access through
         their device settings.</p>
 
@@ -172,19 +173,17 @@
         does not automatically erase previously saved
         location information.</p>
 
-        <p>On Android devices, a saved location is
-        eligible for reuse for up to 24 hours from
-        the original location fix, subject to permission
-        and validity checks.</p>
+        <p>Starting with Android app version 1.0.2, ShubaVela keeps
+        your last saved location on your device for offline use.
+        Turning off location services or revoking permission does
+        not erase it. The saved location has no fixed expiry.
+        It remains until a successful update replaces it, you clear
+        the app's data or you uninstall the app.</p>
 
-        <p>The Android application discards saved
-        location information when it detects that
-        location permission has been revoked or
-        the saved location is no longer valid.
-        Previously saved precise location information
-        is also discarded when the application detects
-        that only approximate location permission
-        remains available.</p>
+        <p>Earlier Android versions limited reuse to 24 hours from
+        the original location fix and discarded the saved location
+        when they detected that permission had been revoked or
+        the location was no longer valid.</p>
 
         <p>Deleting ShubaVela normally removes its locally
         stored application data. Device backups managed
@@ -218,12 +217,17 @@
         depending on your device and operating
         system version.</p>
 
-        <p>If location access is unavailable, the
-        application may continue using a permitted
-        and valid saved location or a default fallback
-        location, where supported. Some functionality
-        may be unavailable until a usable location
-        is obtained.</p>
+        <p>In ShubaVela 1.0.2 and later on Android, you can keep
+        using a saved location without granting access again.
+        To update it, enable location services, allow ShubaVela to
+        access your location and tap the refresh icon in Settings.
+        If you have no saved location, you need to allow access
+        to set one up.</p>
+
+        <p>On Apple devices, the application may continue using a
+        saved location or a default fallback location, where supported.
+        Some functionality may be unavailable until a usable
+        location is obtained.</p>
 
         <p>Users should verify the displayed location
         before relying on calculated timings.</p>
@@ -287,7 +291,7 @@
 
         <p class="metadata">
             Effective date: 10 December 2026.<br>
-            Last updated: 20 December 2026.
+            Last updated: 22 December 2026.
         </p>
     </main>
 
